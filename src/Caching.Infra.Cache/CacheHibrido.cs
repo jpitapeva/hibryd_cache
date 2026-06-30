@@ -38,7 +38,7 @@ namespace Caching.Infra.Cache
 
             var entryOptions = new HybridCacheEntryOptions
             {
-                Expiration = TimeSpan.FromSeconds(150), //Tempo de expiração do cache distribuido(REDIS) e do cache local(MEMORY)
+                Expiration = TimeSpan.FromSeconds(120), //Tempo de expiração do cache distribuido(REDIS) e do cache local(MEMORY)
                 LocalCacheExpiration = TimeSpan.FromSeconds(150), //Tempo de expiração do cache local(MEMORY)
                 //Flags = HybridCacheEntryFlags.  // Configurações adicionais, se necessário
             };
